@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>BGMジェネレーター</title>
+</head>
+<body>
+
+<h2>作業用 / 配信用 BGMジェネレーター</h2>
+
+<button id="play">再生</button>
+<button id="stop">停止</button>
+
+<hr>
+
+<h3>ジャンル</h3>
+<button class="genre" data-genre="chill">Chill</button>
+<button class="genre" data-genre="dark">Dark</button>
+<button class="genre" data-genre="hop">Hop</button>
+<button class="genre" data-genre="ambient">Ambient</button>
+<p>現在のジャンル：<b id="currentGenre">Chill</b></p>
+
+<hr>
+
+<h3>テンポ</h3>
+<button id="tempoDown">−</button>
+<span id="tempoValue">80</span> BPM
+<button id="tempoUp">＋</button>
+
+<hr>
+
+<h3>音源選択</h3>
+
+<div>
+  メロディ：
+  <select id="melodySound">
+    <option value="sine">Sine</option>
+    <option value="fm">FM</option>
+    <option value="am">AM</option>
+  </select>
+</div>
+
+<div>
+  ベース：
+  <select id="bassSound">
+    <option value="mono">Mono</option>
+    <option value="fm">FM</option>
+  </select>
+</div>
+
+<hr>
+
+<h3>音量</h3>
+<div>メロディ <input id="melodyVolume" type="range" min="-40" max="0" value="-12"></div>
+<div>ベース <input id="bassVolume" type="range" min="-40" max="0" value="-14"></div>
+<div>キック <input id="kickVolume" type="range" min="-40" max="0" value="-16"></div>
+<div>スネア <input id="snareVolume" type="range" min="-40" max="0" value="-18"></div>
+<div>ハイハット <input id="hatVolume" type="range" min="-40" max="0" value="-24"></div>
+
+<script src="https://unpkg.com/tone@14.8.49/build/Tone.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
